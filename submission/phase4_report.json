@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-76935586958.us-central1.run.app",
+  "ui_url": "https://storage.googleapis.com/cloudslab-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-996a28",
+    "chat_replies": 3,
+    "instance": "3ac1fbf3",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " elbroway: 't this keep sixter:\nBut now one is passes heer and of friars,\nSirst ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "ebcdfe8a",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
